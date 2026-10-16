@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "BA Traduction Web" },
+  "extDescription": { "message": "Translates Japanese web pages with BA Traduction (local or online AI)." },
+  "cmdToggle": { "message": "Translate the page / show the original" },
+  "badgeProgress": { "message": "BA Traduction… $DONE$/$TOTAL$", "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } } },
+  "badgeDone": { "message": "BA Traduction ✓ $TOTAL$ texts", "placeholders": { "total": { "content": "$1" } } },
+  "badgeOffline": { "message": "BA Traduction is not open: start the app and try again" },
+  "badgeNone": { "message": "BA Traduction: no Japanese text here" },
+  "badgeOriginal": { "message": "Original shown — Alt+T to translate again" },
+  "badgeHint": { "message": "Click to switch between translation and original (Alt+T)" },
+  "popupChecking": { "message": "Checking…" },
+  "popupReady": { "message": "BA Traduction is ready" },
+  "popupOffline": { "message": "BA Traduction is not open: start the app" },
+  "popupTranslate": { "message": "Translate this page" },
+  "popupOriginal": { "message": "Show the original" },
+  "popupAuto": { "message": "Translate automatically" },
+  "popupOn": { "message": "on $SITE$", "placeholders": { "site": { "content": "$1" } } },
+  "popupHelp": { "message": "Shortcut: Alt+T. Hover a translated text to see the original. Language and engine are set in the BA Traduction app." },
+  "popupUnavailable": { "message": "Not available on this page (browser internal page?)" }
+}

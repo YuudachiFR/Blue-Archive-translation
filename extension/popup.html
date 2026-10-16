@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --bg:#16181d; --card:#20232b; --border:#2e323c; --text:#e8eaf0; --muted:#9aa3b2; --accent:#2d9cff; --ok:#3ddc97; --ko:#ff5c6c; }
+  body { margin:0; width:300px; background:var(--bg); color:var(--text); font:14px "Segoe UI",system-ui,sans-serif; }
+  .page { padding:16px; display:flex; flex-direction:column; gap:12px; }
+  h1 { margin:0; font-size:17px; font-weight:600; }
+  .status { display:flex; align-items:center; gap:8px; font-size:13px; color:var(--muted); }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--muted); flex:none; }
+  .ok .dot { background:var(--ok); } .ko .dot { background:var(--ko); }
+  button { border:0; border-radius:8px; padding:10px; font:600 14px "Segoe UI",system-ui,sans-serif; color:#fff; background:#30343f; cursor:pointer; }
+  button.primary { background:var(--accent); }
+  button:hover { filter:brightness(1.12); }
+  label { display:flex; align-items:center; gap:8px; font-size:13px; background:var(--card); border:1px solid var(--border); border-radius:8px; padding:10px; cursor:pointer; }
+  .help { font-size:12px; color:var(--muted); line-height:1.4; }
+</style>
+</head>
+<body>
+  <div class="page">
+    <h1 data-i18n="extName"></h1>
+    <div id="status" class="status"><span class="dot"></span><span id="statusText" data-i18n="popupChecking"></span></div>
+    <button id="translate" class="primary" data-i18n="popupTranslate"></button>
+    <button id="original" data-i18n="popupOriginal"></button>
+    <label><input type="checkbox" id="auto"> <span data-i18n="popupAuto"></span> <span id="site"></span></label>
+    <div class="help" data-i18n="popupHelp"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

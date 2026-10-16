@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "BA Traduction Web" },
+  "extDescription": { "message": "Traduit les pages web japonaises avec BA Traduction (IA locale ou en ligne)." },
+  "cmdToggle": { "message": "Traduire la page / afficher l'original" },
+  "badgeProgress": { "message": "BA Traduction… $DONE$/$TOTAL$", "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } } },
+  "badgeDone": { "message": "BA Traduction ✓ $TOTAL$ textes", "placeholders": { "total": { "content": "$1" } } },
+  "badgeOffline": { "message": "BA Traduction n'est pas ouvert : lance l'appli puis réessaie" },
+  "badgeNone": { "message": "BA Traduction : aucun texte japonais ici" },
+  "badgeOriginal": { "message": "Original affiché — Alt+T pour retraduire" },
+  "badgeHint": { "message": "Cliquer pour basculer traduction / original (Alt+T)" },
+  "popupChecking": { "message": "Vérification…" },
+  "popupReady": { "message": "BA Traduction est prêt" },
+  "popupOffline": { "message": "BA Traduction n'est pas ouvert : lance l'appli" },
+  "popupTranslate": { "message": "Traduire cette page" },
+  "popupOriginal": { "message": "Afficher l'original" },
+  "popupAuto": { "message": "Traduire automatiquement" },
+  "popupOn": { "message": "sur $SITE$", "placeholders": { "site": { "content": "$1" } } },
+  "popupHelp": { "message": "Raccourci : Alt+T. Survole un texte traduit pour voir l'original. La langue et le moteur se règlent dans l'appli BA Traduction." },
+  "popupUnavailable": { "message": "Impossible sur cette page (page interne du navigateur ?)" }
+}
